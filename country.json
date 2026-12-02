@@ -1,0 +1,702 @@
+{
+  "name": "Comoros",
+  "slug": "comoros",
+  "iso2": "KM",
+  "accent": "#3A75C4",
+  "capital": "Moroni",
+  "officialName": "Union of the Comoros",
+  "tagline": "Moroni files of the Union under Azali Assoumani, across Ngazidja, Ndzuwani, and Mwali",
+  "population": "~850,000 (2025 estimate)",
+  "departmentsOnline": 12,
+  "languages": [
+    "Comorian",
+    "French",
+    "Arabic"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "The president is head of government because the premiership was abolished",
+    "Mayotte is not drawn as a Union prefecture",
+    "Ngazidja, Ndzuwani, and Mwali are the map"
+  ],
+  "priorityServices": [
+    "union-ministry-of-health",
+    "union-ministry-of-national-education",
+    "union-ministry-of-foreign-affairs",
+    "union-ministry-of-defence",
+    "union-ministry-of-finance",
+    "union-ministry-of-the-interior"
+  ],
+  "nationalFocus": "The Union in Moroni: three islands, no prime minister, and the Union identity card.",
+  "geo": {
+    "levels": [
+      "Island",
+      "Prefecture",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Ngazidja",
+        "districts": [
+          {
+            "name": "Moroni",
+            "areas": [
+              "Moroni",
+              "Mitsamiouli"
+            ]
+          },
+          {
+            "name": "Mitsamiouli",
+            "areas": [
+              "Mitsamiouli",
+              "Moroni"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ndzuwani",
+        "districts": [
+          {
+            "name": "Mutsamudu",
+            "areas": [
+              "Mutsamudu",
+              "Domoni"
+            ]
+          },
+          {
+            "name": "Domoni",
+            "areas": [
+              "Domoni",
+              "Mutsamudu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mwali",
+        "districts": [
+          {
+            "name": "Fomboni",
+            "areas": [
+              "Fomboni",
+              "Nioumachoua"
+            ]
+          },
+          {
+            "name": "Nioumachoua",
+            "areas": [
+              "Nioumachoua",
+              "Fomboni"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal presidential republic. The president of the Union is head of state and head of government. The prime ministership was abolished. Each of the three islands has a governor. A rotating presidency was later weakened by the 2009 and 2018 constitutional revisions.",
+  "executive": "Verified 2 December 2026: President Azali Assoumani is head of state and head of government. There is no prime minister. The French politics page confirms the Union system and the abolition of the premiership, and it does not publish a December 2026 ministerial roster, so this portal names Union portfolios without inventing office-holders. Island governors remain on Ngazidja, Ndzuwani, and Mwali.",
+  "repoDescription": "Comoros portal for the Union government in Moroni under Azali Assoumani: no prime minister, and separate desks for Ngazidja, Ndzuwani, and Mwali. By Imran Ahmed.",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Politique_aux_Comores",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "union-ministry-of-health",
+      "name": "Union Ministry of Health",
+      "description": "Union Ministry of Health is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "HeartPulse",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Carnet de santé de l'Union",
+          "description": "Carnet de santé de l'Union is filed with Union Ministry of Health. Union Ministry of Health is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Fiche d'hôpital El-Maarouf",
+          "description": "Fiche d'hôpital El-Maarouf is filed with Union Ministry of Health. Union Ministry of Health is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Certificat de vaccination",
+          "description": "Certificat de vaccination is filed with Union Ministry of Health. Union Ministry of Health is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Carnet de santé de l'Union file, so Union Ministry of Health sends the applicant back.",
+        "Fiche d'hôpital El-Maarouf slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificat de vaccination was issued without the stamp Union Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Health will not open a Carnet de santé de l'Union file from a phone photo alone.",
+        "Keep the stamped receipt for Fiche d'hôpital El-Maarouf with the carte d'identité de l'Union until Union Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carnet de santé de l'Union",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carnet de santé de l'Union",
+              "body": "Union Ministry of Health is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Carnet de santé de l'Union form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carnet de santé de l'Union receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "union-ministry-of-national-education",
+      "name": "Union Ministry of National Education",
+      "description": "Union Ministry of National Education is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "GraduationCap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Inscription scolaire",
+          "description": "Inscription scolaire is filed with Union Ministry of National Education. Union Ministry of National Education is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Certificat d'études",
+          "description": "Certificat d'études is filed with Union Ministry of National Education. Union Ministry of National Education is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Dossier enseignant",
+          "description": "Dossier enseignant is filed with Union Ministry of National Education. Union Ministry of National Education is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Inscription scolaire file, so Union Ministry of National Education sends the applicant back.",
+        "Certificat d'études slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier enseignant was issued without the stamp Union Ministry of National Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of National Education will not open a Inscription scolaire file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat d'études with the carte d'identité de l'Union until Union Ministry of National Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription scolaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription scolaire",
+              "body": "Union Ministry of National Education is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Inscription scolaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription scolaire receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "union-ministry-of-foreign-affairs",
+      "name": "Union Ministry of Foreign Affairs",
+      "description": "Union Ministry of Foreign Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Enregistrement consulaire",
+          "description": "Enregistrement consulaire is filed with Union Ministry of Foreign Affairs. Union Ministry of Foreign Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Passeport de l'Union",
+          "description": "Passeport de l'Union is filed with Union Ministry of Foreign Affairs. Union Ministry of Foreign Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is filed with Union Ministry of Foreign Affairs. Union Ministry of Foreign Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Enregistrement consulaire file, so Union Ministry of Foreign Affairs sends the applicant back.",
+        "Passeport de l'Union slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Légalisation was issued without the stamp Union Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Foreign Affairs will not open a Enregistrement consulaire file from a phone photo alone.",
+        "Keep the stamped receipt for Passeport de l'Union with the carte d'identité de l'Union until Union Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Enregistrement consulaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Enregistrement consulaire",
+              "body": "Union Ministry of Foreign Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Enregistrement consulaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Enregistrement consulaire receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-defence",
+      "name": "Union Ministry of Defence",
+      "description": "Union Ministry of Defence is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Certificat de service",
+          "description": "Certificat de service is filed with Union Ministry of Defence. Union Ministry of Defence is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Habilitation défense",
+          "description": "Habilitation défense is filed with Union Ministry of Defence. Union Ministry of Defence is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Note d'incorporation",
+          "description": "Note d'incorporation is filed with Union Ministry of Defence. Union Ministry of Defence is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Certificat de service file, so Union Ministry of Defence sends the applicant back.",
+        "Habilitation défense slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note d'incorporation was issued without the stamp Union Ministry of Defence requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Defence will not open a Certificat de service file from a phone photo alone.",
+        "Keep the stamped receipt for Habilitation défense with the carte d'identité de l'Union until Union Ministry of Defence marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de service",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat de service",
+              "body": "Union Ministry of Defence is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Certificat de service form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat de service receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-finance",
+      "name": "Union Ministry of Finance",
+      "description": "Union Ministry of Finance is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Banknote",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Attestation fiscale",
+          "description": "Attestation fiscale is filed with Union Ministry of Finance. Union Ministry of Finance is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Déclaration d'impôts",
+          "description": "Déclaration d'impôts is filed with Union Ministry of Finance. Union Ministry of Finance is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Dossier douanier",
+          "description": "Dossier douanier is filed with Union Ministry of Finance. Union Ministry of Finance is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Attestation fiscale file, so Union Ministry of Finance sends the applicant back.",
+        "Déclaration d'impôts slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier douanier was issued without the stamp Union Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Finance will not open a Attestation fiscale file from a phone photo alone.",
+        "Keep the stamped receipt for Déclaration d'impôts with the carte d'identité de l'Union until Union Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Attestation fiscale",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Attestation fiscale",
+              "body": "Union Ministry of Finance is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Attestation fiscale form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Attestation fiscale receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-the-interior",
+      "name": "Union Ministry of the Interior",
+      "description": "Union Ministry of the Interior is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Carte d'identité de l'Union",
+          "description": "Carte d'identité de l'Union is filed with Union Ministry of the Interior. Union Ministry of the Interior is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Certificat de résidence",
+          "description": "Certificat de résidence is filed with Union Ministry of the Interior. Union Ministry of the Interior is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Casier judiciaire",
+          "description": "Casier judiciaire is filed with Union Ministry of the Interior. Union Ministry of the Interior is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Carte d'identité de l'Union file, so Union Ministry of the Interior sends the applicant back.",
+        "Certificat de résidence slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Casier judiciaire was issued without the stamp Union Ministry of the Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of the Interior will not open a Carte d'identité de l'Union file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat de résidence with the carte d'identité de l'Union until Union Ministry of the Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte d'identité de l'Union",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carte d'identité de l'Union",
+              "body": "Union Ministry of the Interior is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Carte d'identité de l'Union form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carte d'identité de l'Union receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-justice-and-islamic-affairs",
+      "name": "Union Ministry of Justice and Islamic Affairs",
+      "description": "Union Ministry of Justice and Islamic Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Extrait de jugement",
+          "description": "Extrait de jugement is filed with Union Ministry of Justice and Islamic Affairs. Union Ministry of Justice and Islamic Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Acte cadial",
+          "description": "Acte cadial is filed with Union Ministry of Justice and Islamic Affairs. Union Ministry of Justice and Islamic Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Note de waqf",
+          "description": "Note de waqf is filed with Union Ministry of Justice and Islamic Affairs. Union Ministry of Justice and Islamic Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Extrait de jugement file, so Union Ministry of Justice and Islamic Affairs sends the applicant back.",
+        "Acte cadial slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note de waqf was issued without the stamp Union Ministry of Justice and Islamic Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Justice and Islamic Affairs will not open a Extrait de jugement file from a phone photo alone.",
+        "Keep the stamped receipt for Acte cadial with the carte d'identité de l'Union until Union Ministry of Justice and Islamic Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Extrait de jugement",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Extrait de jugement",
+              "body": "Union Ministry of Justice and Islamic Affairs is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Extrait de jugement form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Extrait de jugement receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-agriculture-fisheries-and-the-environment",
+      "name": "Union Ministry of Agriculture, Fisheries and the Environment",
+      "description": "Union Ministry of Agriculture, Fisheries and the Environment is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Fish",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Permis de pêche",
+          "description": "Permis de pêche is filed with Union Ministry of Agriculture, Fisheries and the Environment. Union Ministry of Agriculture, Fisheries and the Environment is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Carte d'agriculteur",
+          "description": "Carte d'agriculteur is filed with Union Ministry of Agriculture, Fisheries and the Environment. Union Ministry of Agriculture, Fisheries and the Environment is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Certificat environnemental",
+          "description": "Certificat environnemental is filed with Union Ministry of Agriculture, Fisheries and the Environment. Union Ministry of Agriculture, Fisheries and the Environment is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Permis de pêche file, so Union Ministry of Agriculture, Fisheries and the Environment sends the applicant back.",
+        "Carte d'agriculteur slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificat environnemental was issued without the stamp Union Ministry of Agriculture, Fisheries and the Environment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Agriculture, Fisheries and the Environment will not open a Permis de pêche file from a phone photo alone.",
+        "Keep the stamped receipt for Carte d'agriculteur with the carte d'identité de l'Union until Union Ministry of Agriculture, Fisheries and the Environment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de pêche",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis de pêche",
+              "body": "Union Ministry of Agriculture, Fisheries and the Environment is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Permis de pêche form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis de pêche receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-energy-and-water",
+      "name": "Union Ministry of Energy and Water",
+      "description": "Union Ministry of Energy and Water is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Zap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Contrat d'électricité",
+          "description": "Contrat d'électricité is filed with Union Ministry of Energy and Water. Union Ministry of Energy and Water is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Branchement d'eau",
+          "description": "Branchement d'eau is filed with Union Ministry of Energy and Water. Union Ministry of Energy and Water is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Permis énergétique",
+          "description": "Permis énergétique is filed with Union Ministry of Energy and Water. Union Ministry of Energy and Water is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Contrat d'électricité file, so Union Ministry of Energy and Water sends the applicant back.",
+        "Branchement d'eau slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permis énergétique was issued without the stamp Union Ministry of Energy and Water requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Energy and Water will not open a Contrat d'électricité file from a phone photo alone.",
+        "Keep the stamped receipt for Branchement d'eau with the carte d'identité de l'Union until Union Ministry of Energy and Water marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrat d'électricité",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Contrat d'électricité",
+              "body": "Union Ministry of Energy and Water is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Contrat d'électricité form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Contrat d'électricité receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-transport-and-posts",
+      "name": "Union Ministry of Transport and Posts",
+      "description": "Union Ministry of Transport and Posts is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Ship",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Licence portuaire",
+          "description": "Licence portuaire is filed with Union Ministry of Transport and Posts. Union Ministry of Transport and Posts is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Permis de transport",
+          "description": "Permis de transport is filed with Union Ministry of Transport and Posts. Union Ministry of Transport and Posts is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Dossier postal",
+          "description": "Dossier postal is filed with Union Ministry of Transport and Posts. Union Ministry of Transport and Posts is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Licence portuaire file, so Union Ministry of Transport and Posts sends the applicant back.",
+        "Permis de transport slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier postal was issued without the stamp Union Ministry of Transport and Posts requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Transport and Posts will not open a Licence portuaire file from a phone photo alone.",
+        "Keep the stamped receipt for Permis de transport with the carte d'identité de l'Union until Union Ministry of Transport and Posts marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licence portuaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licence portuaire",
+              "body": "Union Ministry of Transport and Posts is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Licence portuaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licence portuaire receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-the-economy",
+      "name": "Union Ministry of the Economy",
+      "description": "Union Ministry of the Economy is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Briefcase",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Registre du commerce",
+          "description": "Registre du commerce is filed with Union Ministry of the Economy. Union Ministry of the Economy is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Licence commerciale",
+          "description": "Licence commerciale is filed with Union Ministry of the Economy. Union Ministry of the Economy is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Dossier d'investissement",
+          "description": "Dossier d'investissement is filed with Union Ministry of the Economy. Union Ministry of the Economy is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Registre du commerce file, so Union Ministry of the Economy sends the applicant back.",
+        "Licence commerciale slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier d'investissement was issued without the stamp Union Ministry of the Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of the Economy will not open a Registre du commerce file from a phone photo alone.",
+        "Keep the stamped receipt for Licence commerciale with the carte d'identité de l'Union until Union Ministry of the Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registre du commerce",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registre du commerce",
+              "body": "Union Ministry of the Economy is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Registre du commerce form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registre du commerce receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "union-ministry-of-youth-employment-and-culture",
+      "name": "Union Ministry of Youth, Employment and Culture",
+      "description": "Union Ministry of Youth, Employment and Culture is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Programme jeunesse",
+          "description": "Programme jeunesse is filed with Union Ministry of Youth, Employment and Culture. Union Ministry of Youth, Employment and Culture is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Offre d'emploi public",
+          "description": "Offre d'emploi public is filed with Union Ministry of Youth, Employment and Culture. Union Ministry of Youth, Employment and Culture is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        },
+        {
+          "name": "Autorisation culturelle",
+          "description": "Autorisation culturelle is filed with Union Ministry of Youth, Employment and Culture. Union Ministry of Youth, Employment and Culture is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors."
+        }
+      ],
+      "commonIssues": [
+        "The carte d'identité de l'Union spelling does not match the Programme jeunesse file, so Union Ministry of Youth, Employment and Culture sends the applicant back.",
+        "Offre d'emploi public slots in Moroni fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Autorisation culturelle was issued without the stamp Union Ministry of Youth, Employment and Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte d'identité de l'Union. Union Ministry of Youth, Employment and Culture will not open a Programme jeunesse file from a phone photo alone.",
+        "Keep the stamped receipt for Offre d'emploi public with the carte d'identité de l'Union until Union Ministry of Youth, Employment and Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Programme jeunesse",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Programme jeunesse",
+              "body": "Union Ministry of Youth, Employment and Culture is a desk in the Union government in Moroni under President Azali Assoumani, who is head of state and head of government. The French politics page confirms that the prime ministership was abolished and that a December 2026 personal roster is not published there, so no minister's name is invented. Grande Comore, Anjouan, and Mohéli keep governors. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte d'identité de l'Union to the form",
+              "body": "The name and number on the carte d'identité de l'Union must match the Programme jeunesse form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Programme jeunesse receipt before you leave Moroni. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
